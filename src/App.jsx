@@ -6,6 +6,7 @@ import './App.css'
 import { createBrowserRouter, RouterProvider, Link, Outlet } from 'react-router';
 import CreateTest from './pages/test/CreateTest.jsx';
 import TestDashboard from './pages/test/TestDashboard.jsx';
+import TestGrid from './pages/test/TestGrid.jsx';
 
 const Home = () => <h2>🏠 Home Page - Welcome!</h2>;
 const About = () => <h2>ℹ️ About Page - Learn about us.</h2>;
@@ -21,6 +22,7 @@ const RootLayout = () => {
         <Link to="/about">About</Link>
         <Link to="/create-test">Create Test</Link>
         <Link to="/test-dashboard">Test Dashboard</Link>
+        <Link to="/test-grid">Test Grid</Link>
         <Link to="/contact-us">Broken Link (Test 404)</Link>
       </nav>
       <hr />
@@ -42,6 +44,7 @@ const router = createBrowserRouter([
       { path: 'about', element: <About /> }, // Loads at http://localhost:5173/about
       { path: 'create-test', element: <CreateTest /> },
       { path: 'test-dashboard', element: <TestDashboard /> },
+      { path: 'test-grid', element: <TestGrid /> },
     ],
   },
 ]);

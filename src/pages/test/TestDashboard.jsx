@@ -13,7 +13,7 @@ const TestGrid = () => {
       try {
         setLoading(true);
         // Swap this endpoint path with your actual Spring Boot GET mapping if available
-        const response = await apiService.get('/insight/api/v1/test/list');
+        const response = await apiService.get('/test/list');
         setTests(response.data);
       } catch (err) {
         console.error('Failed to load grid matrix entries:', err);
