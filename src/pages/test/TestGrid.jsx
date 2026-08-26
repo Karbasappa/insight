@@ -1,5 +1,7 @@
 import { useState, useEffect } from 'react';
 import apiService from '../../services/api';
+import { Link } from 'react-router'; // matching your react-router version in App.jsx
+
 
 const TestGrid = () => {
   const [tests, setTests] = useState([]);
@@ -128,7 +130,14 @@ const TestGrid = () => {
                   <tr key={index} style={index % 2 === 0 ? styles.trEven : styles.trOdd}>
                     {/* Primary Meta Fields Column */}
                     <td style={styles.td}>
-                      <div style={styles.boldText}>{test.name}</div>
+                      <div style={styles.boldText}>
+                                          <Link 
+                        to={`/test-view/${test.id || index}`} 
+                        style={styles.testLink}
+                      >
+                        {test.name}
+                      </Link>
+                      </div>
                       <div style={styles.subText}>{test.testType || 'General Type'}</div>
                     </td>
                     
