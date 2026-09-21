@@ -5,7 +5,17 @@ import CreateTest from './pages/test/CreateTest.jsx';
 import TestGrid from './pages/test/TestGrid.jsx';
 import TestDetailView from './pages/test/TestDetailView.jsx';
 
-const Home = () => <h2>🏠 Home Page - Welcome!</h2>;
+const Home = () =>  { 
+  const fruites = ['apple','banana']
+  return (
+  <h2>🏠 Home Page - Welcome!
+    {
+      fruites.map((fruite,index) => (
+        <li key={index}>{fruite}</li>
+      ))
+    }
+ 
+</h2>)};
 const About = () => <h2>ℹ️ About Page - Learn about us.</h2>;
 const NotFound = () => <h2>⚠️ 404 - Page Not Found</h2>;
 
